@@ -1,6 +1,6 @@
 # SUPUS Automation Center
 
-![SUPUS Automation Center](assets/branding/supus-banner.svg)
+![SUPUS Automation Center](assets/branding/supus-banner.webp)
 
 **Обнаружение сети · Инвентаризация · Топология · Автоматизация**
 

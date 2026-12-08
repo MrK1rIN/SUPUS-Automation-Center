@@ -1,6 +1,6 @@
 # SUPUS Automation Center
 
-![SUPUS Automation Center](assets/branding/supus-banner.svg)
+![SUPUS Automation Center](assets/branding/supus-banner.webp)
 
 **Network discovery · Infrastructure inventory · Topology · Automation**
 

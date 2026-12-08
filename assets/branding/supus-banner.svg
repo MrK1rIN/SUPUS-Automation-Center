@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">SUPUS Automation Center</title>
+<desc id="desc">Graphite and turquoise product banner with stylized network topology.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#121212"/><stop offset="1" stop-color="#172424"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#00eccf" opacity=".13"/></pattern>
+</defs>
+<rect x="1" y="1" width="1278" height="358" rx="18" fill="url(#bg)" stroke="#394141" stroke-width="2"/>
+<rect x="749" y="20" width="510" height="320" rx="12" fill="url(#grid)"/>
+<path d="M748 40v280" stroke="#394141" stroke-dasharray="3 7"/>
+<g transform="translate(49 66) scale(.43)">
+<rect x="4" y="4" width="248" height="248" rx="50" fill="#121212" stroke="#394141" stroke-width="3"/>
+<rect x="19" y="19" width="218" height="218" rx="37" fill="none" stroke="#00eccf" stroke-opacity=".20"/>
+<g fill="none" stroke="#00eccf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M176 68H101Q72 68 72 97T101 126H155Q184 126 184 155T155 184H80"/><path d="M128 46v22M128 184v26" stroke-width="3" opacity=".58"/></g>
+<g fill="#121212" stroke="#00eccf" stroke-width="6"><circle cx="176" cy="68" r="13"/><circle cx="80" cy="184" r="13"/></g>
+<g fill="#00eccf"><circle cx="128" cy="46" r="4"/><circle cx="128" cy="210" r="4"/></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="185" y="59" font-size="15" font-weight="700" letter-spacing="3.1" fill="#00eccf">NETWORK AUTOMATION</text>
+<text x="180" y="139" font-size="88" font-weight="800" letter-spacing="4" fill="#f1f1f1">SUPUS</text>
+<text x="185" y="180" font-size="31" font-weight="400" fill="#d8dddd" letter-spacing="1.1">Automation Center</text>
+<path d="M50 222h655" stroke="#394141"/>
+<text x="50" y="259" font-size="22" fill="#d8dddd">Discovery · Inventory · Topology · Monitoring</text>
+<text x="50" y="307" font-size="15" fill="#8f9b9b" letter-spacing=".8">INDEPENDENT AUTOMATION PLATFORM FOR NETBOX</text>
+<rect x="590" y="283" width="115" height="34" rx="17" fill="#00eccf" fill-opacity=".08" stroke="#00eccf" stroke-opacity=".6"/>
+<text x="647.5" y="305" font-size="13" font-weight="700" text-anchor="middle" fill="#00eccf" letter-spacing="1">PRE-BETA</text>
+</g>
+<g fill="none" stroke="#00eccf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1001 179H877V84H825M1001 179H1131V84H1183M1001 179H877V272H825M1001 179H1131V272H1183" opacity=".55"/>
+<path d="M1001 179V56M1001 179V300" opacity=".33" stroke-dasharray="4 8"/>
+</g>
+<g fill="#00eccf"><circle cx="877" cy="179" r="4"/><circle cx="1131" cy="179" r="4"/><circle cx="1001" cy="56" r="4"/><circle cx="1001" cy="300" r="4"/></g>
+<g stroke="#00eccf" stroke-opacity=".6" stroke-width="1.5" fill="#1d2626">
+<rect x="790" y="53" width="70" height="62" rx="9"/>
+<rect x="1148" y="53" width="70" height="62" rx="9"/>
+<rect x="790" y="241" width="70" height="62" rx="9"/>
+<rect x="1148" y="241" width="70" height="62" rx="9"/>
+</g>
+<g stroke="#00eccf" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="805" y="68" width="40" height="26" rx="3"/><path d="M825 94v7m-10 0h20"/>
+<path d="M1162 77q21-20 42 0m-35 7q14-13 28 0m-21 7q7-7 14 0"/><circle cx="1183" cy="98" r="2" fill="#00eccf"/>
+<rect x="807" y="258" width="36" height="29" rx="3"/><path d="M807 268h36m-29 9h6m4 0h6m4 0h2"/>
+<path d="M1169 258h28v12h-28zM1166 270h34v15h-34zM1171 285v5h24v-5"/>
+</g>
+<circle cx="1001" cy="179" r="74" fill="#00eccf" opacity=".035" stroke="#00eccf" stroke-width="1"/>
+<circle cx="1001" cy="179" r="57" fill="#121b1b" stroke="#00eccf" stroke-width="2"/>
+<g stroke="#00eccf" fill="none" stroke-width="2.5"><rect x="970" y="156" width="62" height="46" rx="7"/><path d="M981 168h40M981 179h40M981 190h40"/></g>
+<g fill="#00eccf"><circle cx="981" cy="168" r="3"/><circle cx="981" cy="179" r="3"/><circle cx="981" cy="190" r="3"/></g>
+</svg>

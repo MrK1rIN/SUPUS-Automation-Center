@@ -1,5 +1,7 @@
 # SUPUS Automation Center
 
+![SUPUS Automation Center](assets/branding/supus-banner.svg)
+
 **Network discovery · Infrastructure inventory · Topology · Automation**
 
 [Русский](README_RU.md) | [Documentation](docs/README.md) | [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md)
@@ -60,6 +62,10 @@ SUPUS is developed as a single edition. Access and licensing terms for external 
 - [Release history](CHANGELOG.md)
 - [Security](SECURITY.md)
 - [Support](SUPPORT.md)
+
+## Interface
+
+The gallery will be populated with verified screenshots from the running system. [Gallery plan](assets/screenshots/README.md).
 
 ## Author
 

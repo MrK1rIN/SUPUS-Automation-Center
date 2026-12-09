@@ -14,6 +14,10 @@ SUPUS Automation Center is an independent network automation platform designed t
 
 ## What SUPUS does
 
+![Six SUPUS capabilities: automation, infrastructure, topology, integration, monitoring and safety](assets/branding/supus-features.webp)
+
+*Conceptual product illustration.*
+
 | Capability | Description |
 | --- | --- |
 | Network discovery | MikroTik API, Generic SNMP and externally installed Nmap |
@@ -63,9 +67,24 @@ SUPUS is developed as a single edition. Access and licensing terms for external 
 - [Security](SECURITY.md)
 - [Support](SUPPORT.md)
 
-## Interface
+## Interface gallery
 
-The gallery will be populated with verified screenshots from the running system. [Gallery plan](assets/screenshots/README.md).
+This section is reserved for real screenshots from a sanitized SUPUS evaluation environment.
+
+| View | Content |
+| --- | --- |
+| Dashboard | Main interface and synchronization status |
+| Network Topology | Network map and equipment connections |
+| Monitor Equipment | Equipment catalog and switch ports |
+| Printer Monitoring | Printer status and consumables |
+| Wi-Fi | Access points and connected clients |
+| Diagnostics | Subsystem diagnostics |
+
+[Gallery and screenshot requirements](assets/screenshots/README.md). Interface screenshots have not yet been published.
+
+## Visual identity
+
+[SUPUS brandbook](assets/branding/supus-brandbook.webp) · [Brand assets](assets/branding/README.md)
 
 ## Author
 

@@ -1,8 +1,8 @@
 # Product media
 
-- [Branding draft](branding/README.md): editable logo, banner and palette.
-- [Screenshot gallery plan](screenshots/README.md): capture requirements for the real SUPUS interface.
+- [Visual identity and original assets](branding/README.md): main banner, brandbook and promotional illustration.
+- [Interface gallery](screenshots/README.md): planned real screenshots and capture requirements.
 
-Before publication, remove or mask real IP addresses, MAC addresses, device names, network topology details, usernames, credentials and organization identifiers.
+Promotional illustrations are distinct from actual application screenshots. Before publication, remove or mask real IP addresses, MAC addresses, device names, network topology details, usernames, credentials and organization identifiers.
 
-The repository is private while these materials are under review. No application source code or installation packages are stored here.
+The repository remains private while the materials are under review. No application source code or installation packages are stored here.

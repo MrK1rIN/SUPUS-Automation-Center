@@ -1,17 +1,27 @@
-# SUPUS visual identity — draft
+# SUPUS visual identity
 
-The editable SVG mark and banner are proposed branding assets for review. They use the actual SUPUS interface palette and a stylized network-node motif; the network drawing is conceptual and not a screenshot.
+The original SUPUS brandbook and promotional artwork supplied by the project owner are the reference for the product presentation. The visual identity combines a luminous turquoise hexagon, a geometric S emblem, dark server infrastructure and network connections.
 
-| Role | Color |
+![SUPUS Automation Center brandbook](supus-brandbook.webp)
+
+## Original assets
+
+| Asset | Purpose |
 | --- | --- |
-| Graphite | `#121212` |
-| Panel | `#252525` |
-| Border | `#394141` |
-| Turquoise accent | `#00ECCF` |
-| Light-theme accent | `#007D73` |
-| Primary text | `#F1F1F1` |
+| [supus-banner.webp](supus-banner.webp) | Main banner for English and Russian README |
+| [supus-brandbook.webp](supus-brandbook.webp) | Visual identity reference |
+| [supus-features.webp](supus-features.webp) | Promotional overview of six product directions |
 
-- [Logo](supus-logo.svg) — 256 × 256, vector.
-- [Banner](supus-banner.svg) — 1280 × 360, vector.
+## Design direction
 
-Branding is not yet approved by the project author. Keep the original SVGs editable. No application files are changed.
+- Dark blue-black and deep teal backgrounds, luminous turquoise accents, pale cyan and near-white typography.
+- Inter is the typeface specified in the brandbook.
+- Six product directions: Automation, Infrastructure, Topology, Integration, Monitoring and Safety.
+
+The images are promotional artwork, not screenshots of the deployed application. The login screen in the brandbook is a design reference, not a claim about the current interface.
+
+## Previous draft
+
+The earlier [SVG banner](supus-banner.svg) and [SVG emblem](supus-logo.svg) are retained for history only and are not the active brand identity.
+
+The original raster images are preserved without modifications. No application files are changed.

@@ -28,6 +28,10 @@ Git blob SHA-1: `15a9de6e282e1eeee480ebfd15d6046096fbe2b0`.
 
 ## Publication status
 
-The video is approved for private review; binary upload is pending. Public distribution is not yet authorized. Before public release, confirm the necessary rights to use the soundtrack in promotional videos and review the video for residual confidential information.
+The approved video has been uploaded to the private repository. Its byte size and Git blob SHA-1 match the approved local MP4; the SHA-256 reference was also verified against that local file.
+
+[Watch or download the approved MP4](SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4).
+
+ Public distribution is not yet authorized. Before public release, confirm the necessary rights to use the soundtrack in promotional videos and review the video for residual confidential information.
 
 [Product overview](../../README.md) · [Русское описание](../../README_RU.md)

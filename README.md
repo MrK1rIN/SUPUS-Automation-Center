@@ -12,6 +12,14 @@
 
 SUPUS Automation Center is an independent network automation platform designed to extend NetBox with automated discovery, infrastructure inventory, topology visualization and equipment monitoring.
 
+## Product video
+
+[![Watch SUPUS Commercial 9.0](assets/branding/supus-social-preview.png)](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)
+
+**[Watch SUPUS Commercial 9.0](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)** · English · 1:35 · Full HD / 30 FPS
+
+A short presentation of SUPUS capabilities. [Video details](assets/video/README.md). Available for private review; public soundtrack usage rights are pending confirmation.
+
 ## What SUPUS does
 
 ![Six SUPUS capabilities: automation, infrastructure, topology, integration, monitoring and safety](assets/branding/supus-features.webp)

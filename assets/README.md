@@ -2,6 +2,7 @@
 
 - [Visual identity and original assets](branding/README.md): main banner, brandbook and promotional illustration.
 - [Interface gallery](screenshots/README.md): ten approved interface images for private review.
+- [Promotional video](video/README.md): approved English Commercial 9.0, available for private review; public soundtrack clearance is pending.
 
 Promotional illustrations are distinct from edited application screenshots. The gallery is based on the actual interface and includes demonstration substitutions.
 

@@ -8,6 +8,14 @@
 
 SUPUS Automation Center — независимая система сетевой автоматизации, расширяющая возможности NetBox за счёт автоматического обнаружения оборудования, инвентаризации, визуализации топологии и мониторинга.
 
+## Рекламный ролик
+
+[![Смотреть SUPUS Commercial 9.0](assets/branding/supus-social-preview.png)](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)
+
+**[Смотреть SUPUS Commercial 9.0](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)** · English · 1:35 · Full HD / 30 FPS
+
+Краткая презентация возможностей SUPUS. [Сведения о ролике](assets/video/README.md). Материал доступен для закрытого просмотра; права на публичное использование музыкального сопровождения ещё не подтверждены.
+
 ## Основные возможности
 
 ![Шесть направлений SUPUS: автоматизация, инфраструктура, топология, интеграции, мониторинг и безопасность](assets/branding/supus-features.webp)

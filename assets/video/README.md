@@ -17,6 +17,12 @@ Approved by the project owner on 9 December 2026 for storage in the private docu
 
 The film includes the approved animated logo, network discovery, topology, equipment monitoring, diagnostics, infrastructure overview, Zabbix Monitor and Path Finder.
 
+## GitHub playback edition
+
+https://github.com/user-attachments/assets/51f8a44e-0cf1-4373-ab83-d7f34f6d7648
+
+The project owner uploaded an optimized MP4 for GitHub inline playback. The repository MP4 and the integrity reference below refer to the unchanged original approved file. Playback is subject to GitHub attachment permissions and browser support.
+
 ## Integrity
 
 SHA-256:

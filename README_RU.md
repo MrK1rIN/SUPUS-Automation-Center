@@ -10,11 +10,13 @@ SUPUS Automation Center — независимая система сетевой
 
 ## Рекламный ролик
 
-[![Смотреть SUPUS Commercial 9.0](assets/branding/supus-social-preview.png)](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)
+https://github.com/user-attachments/assets/51f8a44e-0cf1-4373-ab83-d7f34f6d7648
 
-**[Смотреть SUPUS Commercial 9.0](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)** · English · 1:35 · Full HD / 30 FPS
+**SUPUS Commercial 9.0** · English · 1:35 · Full HD / 30 FPS
 
-Краткая презентация возможностей SUPUS. [Сведения о ролике](assets/video/README.md). Материал доступен для закрытого просмотра; права на публичное использование музыкального сопровождения ещё не подтверждены.
+Краткая презентация возможностей SUPUS. [Оригинальный MP4](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4) · [Сведения о ролике](assets/video/README.md).
+
+Материал доступен для закрытого просмотра; права на публичное использование музыкального сопровождения ещё не подтверждены.
 
 ## Основные возможности
 

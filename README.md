@@ -14,11 +14,13 @@ SUPUS Automation Center is an independent network automation platform designed t
 
 ## Product video
 
-[![Watch SUPUS Commercial 9.0](assets/branding/supus-social-preview.png)](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)
+https://github.com/user-attachments/assets/51f8a44e-0cf1-4373-ab83-d7f34f6d7648
 
-**[Watch SUPUS Commercial 9.0](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4)** · English · 1:35 · Full HD / 30 FPS
+**SUPUS Commercial 9.0** · English · 1:35 · Full HD / 30 FPS
 
-A short presentation of SUPUS capabilities. [Video details](assets/video/README.md). Available for private review; public soundtrack usage rights are pending confirmation.
+A short presentation of SUPUS capabilities. [Original MP4](assets/video/SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4) · [Video details](assets/video/README.md).
+
+Available for private review; public soundtrack usage rights are pending confirmation.
 
 ## What SUPUS does
 

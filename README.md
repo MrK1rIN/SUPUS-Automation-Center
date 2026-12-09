@@ -22,6 +22,18 @@ A short presentation of SUPUS capabilities. [Original MP4](assets/video/SUPUS_Co
 
 Available for private review; public soundtrack usage rights are pending confirmation.
 
+## SUPUS Product Travel — interface walkthrough
+
+https://github.com/user-attachments/assets/7917392f-8970-4a0b-bbc5-b9fa2383a631
+
+**SUPUS Product Travel 1.1** · English · 3:07 · Full HD / 30 FPS
+
+A detailed walkthrough of synchronization, diagnostics, SUPUS Trace, infrastructure overview, switch, printer and Wi-Fi monitoring, network topology, Path Finder, Zabbix Monitor and all 16 settings tabs, including localization.
+
+The demonstration uses the original SUPUS HTML, CSS and JavaScript with simulated API responses. The data are illustrative; the video does not document a live infrastructure test. This is the optimized edition for GitHub inline playback. [Video details](assets/video/README.md).
+
+Available for private review; public soundtrack usage rights are pending confirmation.
+
 ## What SUPUS does
 
 ![Six SUPUS capabilities: automation, infrastructure, topology, integration, monitoring and safety](assets/branding/supus-features.webp)

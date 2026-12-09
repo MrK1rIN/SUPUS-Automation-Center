@@ -1,4 +1,4 @@
-# SUPUS promotional video
+# SUPUS video materials
 
 ## SUPUS Commercial 9.0 — English Synchronized Edition
 
@@ -39,5 +39,25 @@ The approved video has been uploaded to the private repository. Its byte size an
 [Watch or download the approved MP4](SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4).
 
  Public distribution is not yet authorized. Before public release, confirm the necessary rights to use the soundtrack in promotional videos and review the video for residual confidential information.
+
+## SUPUS Product Travel 1.1 — English GitHub Edition
+
+https://github.com/user-attachments/assets/7917392f-8970-4a0b-bbc5-b9fa2383a631
+
+The project owner approved Product Travel 1.1 for private review. The optimized playback edition was supplied as a GitHub video attachment.
+
+| Property | Value |
+| --- | --- |
+| Language | English |
+| Resolution | 1920 × 1080 |
+| Frame rate | 30 fps |
+| Duration | Approximately 3:07 |
+| Format | MP4 (H.264 / AAC) |
+| Optimized file size | Approximately 9.36 MB |
+| Music | ALOTT — Far From Home |
+
+The walkthrough demonstrates 11 functional sections and all 16 settings tabs using original interface components with simulated API responses. The optimized video is referenced by its attachment URL; the full-quality Product Travel MP4 is not added to the repository by this commit. Attachment integrity and browser playback have not been independently verified.
+
+Public distribution requires soundtrack rights confirmation and a confidentiality review.
 
 [Product overview](../../README.md) · [Русское описание](../../README_RU.md)

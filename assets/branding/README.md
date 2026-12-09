@@ -26,11 +26,25 @@ The project owner has approved the following three assets on 9 December 2026. Th
 
 | File | Dimensions | Purpose |
 | --- | --- | --- |
-| `supus-logo-dark.png` | 544 × 169 | Horizontal product logo |
-| `supus-icon.png` | 188 × 188 | Application icon artwork |
-| `supus-social-preview.png` | 1280 × 640 | Repository social preview |
+| [supus-logo-dark.png](supus-logo-dark.png) | 544 × 169 | Horizontal product logo |
+| [supus-icon.png](supus-icon.png) | 188 × 188 | Application icon artwork |
+| [supus-social-preview.png](supus-social-preview.png) | 1280 × 640 | Repository social preview |
 
-Approval is complete; PNG upload and repository Social Preview configuration are pending. The existing original README banner remains unchanged.
+All three approved PNG assets are uploaded and verified against the original files using Git blob SHA-1 and file size. The existing original README banner remains unchanged.
+
+### Horizontal logo
+
+![SUPUS Automation Center horizontal logo](supus-logo-dark.png)
+
+### Application icon
+
+![SUPUS application icon](supus-icon.png)
+
+### Social preview artwork
+
+![SUPUS social preview artwork](supus-social-preview.png)
+
+The artwork is ready. Repository-level Social Preview configuration is deferred until authorized public launch. GitHub allows first-time upload of a social preview image for public repositories; private repositories can upload an image if one was previously configured. See [GitHub documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview). Do not change visibility solely to configure this image.
 
 ### SHA-256 integrity reference
 

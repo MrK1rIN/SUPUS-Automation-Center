@@ -69,18 +69,17 @@ SUPUS is developed as a single edition. Access and licensing terms for external 
 
 ## Interface gallery
 
-This section is reserved for real screenshots from a sanitized SUPUS evaluation environment.
+Based on the running SUPUS interface, these screenshots have been edited for anonymization and demonstration, with selected values replaced by example data. Select an image to open its full-size version.
 
-| View | Content |
+| Feature | Feature |
 | --- | --- |
-| Dashboard | Main interface and synchronization status |
-| Network Topology | Network map and equipment connections |
-| Monitor Equipment | Equipment catalog and switch ports |
-| Printer Monitoring | Printer status and consumables |
-| Wi-Fi | Access points and connected clients |
-| Diagnostics | Subsystem diagnostics |
+| **Synchronization dashboard**<br>[![Synchronization dashboard](assets/screenshots/01-dashboard.png)](assets/screenshots/01-dashboard.png)<br>Synchronization stages, status and progress. | **Radial network topology**<br>[![Radial network topology](assets/screenshots/08-topology-radial.png)](assets/screenshots/08-topology-radial.png)<br>Network segments and connected devices. |
+| **Network equipment overview**<br>[![Network equipment overview](assets/screenshots/09-topology-overview.png)](assets/screenshots/09-topology-overview.png)<br>Inter-switch and infrastructure connections. | **Switch branch topology**<br>[![Switch branch topology](assets/screenshots/10-topology-branches.png)](assets/screenshots/10-topology-branches.png)<br>Physical ports and switch → IP phone → PC chains. |
+| **Monitor Equipment — switches**<br>[![Monitor Equipment — switches](assets/screenshots/03-equipment.png)](assets/screenshots/03-equipment.png)<br>Port map, SNMP readings and traffic. | **Printer monitoring**<br>[![Printer monitoring](assets/screenshots/02-printers.png)](assets/screenshots/02-printers.png)<br>Consumable levels, warnings and counters. |
+| **Wi-Fi monitoring**<br>[![Wi-Fi monitoring](assets/screenshots/04-wifi.png)](assets/screenshots/04-wifi.png)<br>Access point information and client relationships. | **Settings and localization**<br>[![Settings and localization](assets/screenshots/07-settings.png)](assets/screenshots/07-settings.png)<br>Interface preferences and language selection. |
+| **SUPUS Diagnostics**<br>[![SUPUS Diagnostics](assets/screenshots/05-diagnostics.png)](assets/screenshots/05-diagnostics.png)<br>Subsystem checks, warnings and errors. | **SUPUS Trace**<br>[![SUPUS Trace](assets/screenshots/06-trace.png)](assets/screenshots/06-trace.png)<br>Single-target diagnostic route and write barrier status. |
 
-[Gallery and screenshot requirements](assets/screenshots/README.md). Interface screenshots have not yet been published.
+[Full gallery](assets/screenshots/README.md) · Approved for private review; additional privacy checks are required before public release.
 
 ## Visual identity
 

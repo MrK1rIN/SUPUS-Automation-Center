@@ -51,18 +51,17 @@ SUPUS развивается как единая редакция. Оконча�
 
 ## Галерея интерфейса
 
-В этом разделе будут размещены реальные скриншоты SUPUS из обезличенной тестовой среды.
+Скриншоты подготовлены на основе работающего интерфейса SUPUS. Изображения отредактированы для обезличивания и демонстрации; отдельные значения заменены демонстрационными. Нажмите на изображение, чтобы открыть его в полном размере.
 
-| Раздел | Содержание |
+| Функциональный модуль | Функциональный модуль |
 | --- | --- |
-| Dashboard | Главное окно и состояние синхронизации |
-| Network Topology | Карта сети и связи оборудования |
-| Monitor Equipment | Каталог оборудования и порты коммутаторов |
-| Printer Monitoring | Состояние принтеров и расходных материалов |
-| Wi-Fi | Точки доступа и подключённые клиенты |
-| Diagnostics | Диагностика подсистем |
+| **Панель синхронизации**<br>[![Панель синхронизации](assets/screenshots/01-dashboard.png)](assets/screenshots/01-dashboard.png)<br>Этапы, состояние и прогресс синхронизации. | **Радиальная топология**<br>[![Радиальная топология](assets/screenshots/08-topology-radial.png)](assets/screenshots/08-topology-radial.png)<br>Сегменты сети и подключённые устройства. |
+| **Общая топология**<br>[![Общая топология](assets/screenshots/09-topology-overview.png)](assets/screenshots/09-topology-overview.png)<br>Связи сетевого оборудования. | **Ветка коммутатора**<br>[![Ветка коммутатора](assets/screenshots/10-topology-branches.png)](assets/screenshots/10-topology-branches.png)<br>Физические порты и цепочки коммутатор → IP-телефон → ПК. |
+| **Monitor Equipment — коммутаторы**<br>[![Monitor Equipment — коммутаторы](assets/screenshots/03-equipment.png)](assets/screenshots/03-equipment.png)<br>Карта портов, показатели SNMP и трафик. | **Мониторинг принтеров**<br>[![Мониторинг принтеров](assets/screenshots/02-printers.png)](assets/screenshots/02-printers.png)<br>Расходные материалы, предупреждения и счётчики. |
+| **Мониторинг Wi-Fi**<br>[![Мониторинг Wi-Fi](assets/screenshots/04-wifi.png)](assets/screenshots/04-wifi.png)<br>Данные точки доступа и связи с клиентами. | **Настройки и локализация**<br>[![Настройки и локализация](assets/screenshots/07-settings.png)](assets/screenshots/07-settings.png)<br>Параметры интерфейса и выбор языка. |
+| **SUPUS Diagnostics**<br>[![SUPUS Diagnostics](assets/screenshots/05-diagnostics.png)](assets/screenshots/05-diagnostics.png)<br>Проверки подсистем, предупреждения и ошибки. | **SUPUS Trace**<br>[![SUPUS Trace](assets/screenshots/06-trace.png)](assets/screenshots/06-trace.png)<br>Маршрут диагностики устройства и состояние защиты от записи. |
 
-[Галерея и требования к скриншотам](assets/screenshots/README.md). Изображения интерфейса ещё не опубликованы.
+[Полная галерея](assets/screenshots/README.md) · Комплект утверждён для закрытого просмотра. Перед публичным открытием необходима дополнительная проверка конфиденциальности.
 
 ## Фирменный стиль
 

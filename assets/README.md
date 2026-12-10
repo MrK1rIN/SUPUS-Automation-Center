@@ -2,7 +2,7 @@
 
 - [Visual identity and original assets](branding/README.md): main banner, brandbook and promotional illustration.
 - [Interface gallery](screenshots/README.md): ten approved interface images for private review.
-- [Video materials](video/README.md): approved English Commercial 9.0 and Product Travel 1.1, with GitHub inline playback; public soundtrack clearance is pending.
+- [Video materials](video/README.md): Commercial 9.0 and Product Travel 1.1 with GitHub inline playback, and First Setup Guide 1.0 as an original-quality Full HD download. Public soundtrack clearance for Commercial and Product Travel is pending.
 
 Promotional illustrations are distinct from edited application screenshots. The gallery is based on the actual interface and includes demonstration substitutions.
 

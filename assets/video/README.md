@@ -56,8 +56,36 @@ The project owner approved Product Travel 1.1 for private review. The optimized 
 | Optimized file size | Approximately 9.36 MB |
 | Music | ALOTT — Far From Home |
 
-The walkthrough demonstrates 11 functional sections and all 16 settings tabs using original interface components with simulated API responses. The optimized video is referenced by its attachment URL; the full-quality Product Travel MP4 is not added to the repository by this commit. Attachment integrity and browser playback have not been independently verified.
+The walkthrough demonstrates 11 functional sections and all 16 settings tabs using original interface components with simulated API responses. The optimized video is referenced by its attachment URL; the full-quality Product Travel MP4 is not added to the repository by this commit. The project owner confirmed browser playback. Attachment integrity has not been independently verified.
 
 Public distribution requires soundtrack rights confirmation and a confidentiality review.
+
+## SUPUS First Setup Guide 1.0 — English Corrected Edition
+
+**[Download the original-quality MP4](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/media-v1.0/SUPUS_First_Setup_Guide_1_0_English_Corrected_1080p30.mp4)** · [Media release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0)
+
+| Property | Value |
+| --- | --- |
+| Filename | `SUPUS_First_Setup_Guide_1_0_English_Corrected_1080p30.mp4` |
+| Language | English |
+| Resolution | 1920 × 1080 |
+| Frame rate | 30 fps |
+| Duration | 357.1 seconds |
+| Format | MP4 (H.264 / AAC) |
+| Size | 29,333,220 bytes (27.97 MiB) |
+| Installer baseline | Clean Installer 0.6.1, corrected build |
+| Audio | Original instrumental accompaniment |
+
+The guide starts after installation, without repeating the SUPUS–NetBox API setup. It covers initial equipment inventory, drivers, discovery networks, optional integrations, diagnostics, synchronization and scheduling. SUPUS scenes use simulated API responses; NetBox actions are explained by instructional cards. The corrected edition omits the obsolete Nmap configuration workaround. Clean deployment validation is pending.
+
+The release asset retains the original corrected MP4 without additional compression. Its GitHub-reported size and SHA-256 digest match the local corrected file.
+
+SHA-256:
+
+```text
+144489c83ada550e7256328dcab77b2c97642c8c8ab2989cc1d98c8f0e9fb431
+```
+
+Available for private review; public distribution remains subject to project release acceptance and confidentiality review.
 
 [Product overview](../../README.md) · [Русское описание](../../README_RU.md)

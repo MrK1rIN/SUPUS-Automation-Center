@@ -34,6 +34,18 @@ The demonstration uses the original SUPUS HTML, CSS and JavaScript with simulate
 
 Available for private review; public soundtrack usage rights are pending confirmation.
 
+## SUPUS First Setup Guide — post-installation configuration
+
+**SUPUS First Setup Guide 1.0** · English · 5:57 · Full HD / 30 FPS · 27.97 MiB
+
+A step-by-step guide to configuring SUPUS after completing Clean Installer 0.6.1 (corrected build). The installer already establishes the SUPUS–NetBox integration.
+
+Add the first switch, configure drivers and discovery networks, set up optional IP phone, printer, Wi-Fi and Zabbix integrations, run diagnostics and the first synchronization, inspect the results and configure scheduling.
+
+**[Download the setup guide (MP4, Full HD)](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/media-v1.0/SUPUS_First_Setup_Guide_1_0_English_Corrected_1080p30.mp4)** · [Video details](assets/video/README.md)
+
+The original-quality video is available for download without additional compression. SUPUS interface scenes use simulated API responses; NetBox actions are explained with instructional cards. Clean deployment validation of the corrected installer remains a separate acceptance step.
+
 ## What SUPUS does
 
 ![Six SUPUS capabilities: automation, infrastructure, topology, integration, monitoring and safety](assets/branding/supus-features.webp)

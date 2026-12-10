@@ -4,7 +4,7 @@
 
 **Network discovery · Infrastructure inventory · Topology · Automation**
 
-[Русский](README_RU.md) | [Documentation](docs/README.md) | [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md)
+[Русский](README_RU.md) | [Documentation](docs/en/README.md) | [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md)
 
 ![Development status](https://img.shields.io/badge/status-Pre--Beta-orange)
 ![NetBox](https://img.shields.io/badge/integration-NetBox-blue)
@@ -44,7 +44,7 @@ Add the first switch, configure drivers and discovery networks, set up optional 
 
 **[Download the setup guide (MP4, Full HD)](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/media-v1.0/SUPUS_First_Setup_Guide_1_0_English_Corrected_1080p30.mp4)** · [Video details](assets/video/README.md)
 
-The original-quality video is available for download without additional compression. SUPUS interface scenes use simulated API responses; NetBox actions are explained with instructional cards. Clean deployment validation of the corrected installer remains a separate acceptance step.
+The original-quality video is available for download without additional compression. SUPUS interface scenes use simulated API responses; NetBox actions are explained with instructional cards. Deployment and initial live network inventory of corrected Clean Installer 0.6.1 were accepted by the project owner on 10 December 2026.
 
 ## What SUPUS does
 
@@ -69,17 +69,17 @@ Discovery and synchronization depend on network reachability, device capabilitie
 
 The current Pre-Beta targets MikroTik and Generic SNMP for switch discovery. Broader vendor-specific support is not part of this release.
 
-The installer targets a fresh Linux server with NetBox, Python, PostgreSQL, Redis and Nginx. The confirmed clean-install baseline is Ubuntu Server 22.04.5 LTS and NetBox 4.4.5 using installer 0.6. Ubuntu 24.04 and installer 0.6.1 deployment acceptance remain to be confirmed.
+The installer targets a fresh Linux server with NetBox, Python, PostgreSQL, Redis and Nginx. The original clean-install baseline was Ubuntu Server 22.04.5 LTS and NetBox 4.4.5 using installer 0.6. Corrected installer 0.6.1 was accepted on a new VM on 10 December 2026; Ubuntu 24.04 compatibility remains unconfirmed.
 
 Nmap is an external dependency installed separately by the administrator. It is not bundled or automatically installed by SUPUS.
 
-See [supported equipment](docs/supported-hardware.md) and [installation requirements](docs/installation.md).
+See [supported equipment](docs/en/supported-hardware.md) and [installation requirements](docs/en/installation.md).
 
 ## Current status
 
 **Pre-Beta — internal evaluation**
 
-Clean Installer 0.6.1 has been published in the restricted distribution repository on 8 December 2026. Public downloads are not available at this stage. Final clean-install validation, security acceptance and distribution licensing remain pending.
+Clean Installer 0.6.1 was published in the restricted distribution repository on 8 December 2026 and corrected on 9 December. On 10 December 2026 the project owner confirmed successful download from GitHub using wget, clean VM installation, access to NetBox and SUPUS, and live network inventory. Deployment and initial operational validation are accepted. Public downloads, security acceptance and distribution licensing remain pending.
 
 Use only an isolated evaluation environment. Do not expose this build to the public Internet.
 
@@ -89,13 +89,16 @@ This repository is intended for product documentation, announcements and support
 
 SUPUS is developed as a single edition. Access and licensing terms for external distribution have not yet been finalized. Third-party software remains subject to its own licenses.
 
-## Documentation
+## Technical Documentation
 
-- [Architecture](docs/architecture.md)
-- [Installation](docs/installation.md)
-- [Configuration](docs/configuration.md)
-- [Supported equipment](docs/supported-hardware.md)
-- [Troubleshooting](docs/troubleshooting.md)
+Technical Documentation 1.0 RC6 contains 16 technical guides in English and Russian, including 103 configuration settings and a 165-file Python module index. See the [complete documentation](docs/README.md) · [English](docs/en/README.md) · [Русский](docs/ru/README.md) · [Source baseline and acceptance](docs/BASELINE.md).
+
+- [Installation and acceptance](docs/en/installation.md) · [First setup](docs/en/first-setup.md)
+- [Configuration reference](docs/en/configuration.md) · [Architecture](docs/en/architecture.md) · [Module index](docs/en/module-index.md)
+- [Discovery Engine](docs/en/discovery-engine.md) · [Device Identity & IPAM](docs/en/device-identity-ipam.md) · [Network Topology](docs/en/network-topology.md) · [Safety Mechanisms](docs/en/safety-mechanisms.md)
+- [Supported Hardware](docs/en/supported-hardware.md) · [Integrations](docs/en/integrations.md)
+- [Administrator Guide](docs/en/administrator-guide.md) · [Troubleshooting](docs/en/troubleshooting.md)
+- [Backup & Recovery](docs/en/backup-recovery.md) · [Uninstallation](docs/en/uninstallation.md) · [Known Limitations](docs/en/known-limitations.md)
 - [Roadmap](ROADMAP.md)
 - [Release history](CHANGELOG.md)
 - [Security](SECURITY.md)

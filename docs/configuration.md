@@ -1,16 +1,8 @@
-# Configuration
+# Configuration / Конфигурация
 
-SUPUS is intended to be configurable for different networks rather than tied to a specific organization.
+This page has moved to the complete bilingual Technical Documentation 1.0 RC6. / Этот раздел перенесён в полный двуязычный комплект Technical Documentation 1.0 RC6.
 
-Before synchronization, review the following categories:
+- [English](en/configuration.md)
+- [Русский](ru/configuration.md)
 
-- NetBox URL, authorized API credentials and inventory defaults.
-- Switch driver selection: MikroTik and Generic SNMP.
-- Authorized discovery networks and Nmap availability.
-- MikroTik credentials and SNMP settings.
-- Endpoint, printer and wireless discovery settings.
-- Synchronization safety controls and diagnostic settings.
-
-Use environment-specific values; never copy production credentials into issue reports or documentation. Start with read-only checks and preview operations where available before enabling writes.
-
-The exact setting names and defaults are version-dependent. Use the configuration documentation included with the authorized installer.
+[Documentation index / Оглавление](README.md)

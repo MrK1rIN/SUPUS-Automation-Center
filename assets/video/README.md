@@ -76,7 +76,7 @@ Public distribution requires soundtrack rights confirmation and a confidentialit
 | Installer baseline | Clean Installer 0.6.1, corrected build |
 | Audio | Original instrumental accompaniment |
 
-The guide starts after installation, without repeating the SUPUS–NetBox API setup. It covers initial equipment inventory, drivers, discovery networks, optional integrations, diagnostics, synchronization and scheduling. SUPUS scenes use simulated API responses; NetBox actions are explained by instructional cards. The corrected edition omits the obsolete Nmap configuration workaround. Clean deployment validation is pending.
+The guide starts after installation, without repeating the SUPUS–NetBox API setup. It covers initial equipment inventory, drivers, discovery networks, optional integrations, diagnostics, synchronization and scheduling. SUPUS scenes use simulated API responses; NetBox actions are explained by instructional cards. The corrected edition omits the obsolete Nmap configuration workaround. Corrected installer deployment and initial live network inventory were accepted by the project owner on 10 December 2026. See [source baseline and acceptance](../../docs/BASELINE.md).
 
 The release asset retains the original corrected MP4 without additional compression. Its GitHub-reported size and SHA-256 digest match the local corrected file.
 

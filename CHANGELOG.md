@@ -9,7 +9,9 @@ This document summarizes release milestones. It does not include internal implem
 - Installer integrity checks and release audit completed; 32 local installer tests reported passing.
 - Removed obsolete plugin dependency references and generalized legacy environment checks.
 - Application source files retained unchanged from installer 0.6.
-- Clean deployment acceptance of 0.6.1 is pending.
+- Corrected installer configuration on 2026-12-09 without changing the release version; 33/33 local tests reported passing. Application payload unchanged.
+- On 2026-12-10 the project owner accepted the corrected installer after downloading it from GitHub with wget, successfully installing it on a fresh VM, accessing both NetBox and SUPUS, and completing live network inventory.
+- Technical Documentation 1.0 RC6: 16 bilingual guides covering deployment, configuration, core algorithms, integrations, administration and recovery. Public release approval remains separate.
 
 ## 0.6 — Clean Installer (2026-12-07)
 

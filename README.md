@@ -87,7 +87,11 @@ Use only an isolated evaluation environment. Do not expose this build to the pub
 
 This repository is intended for product documentation, announcements and support. Application source code and installation packages are not distributed here.
 
-SUPUS is developed as a single edition. Access and licensing terms for external distribution have not yet been finalized. Third-party software remains subject to its own licenses.
+SUPUS is developed as a single edition and is intended for paid commercial distribution.
+
+**License:** [Proprietary Software — All Rights Reserved](LICENSE.md). Copyright © 2026 Subbotin Kirill (Mr.K1rIN).
+
+Use of proprietary SUPUS software requires authorization from the copyright holder. Detailed commercial terms are provided separately; public distribution is not yet available. Third-party software and materials remain subject to their respective licenses.
 
 ## Technical Documentation
 

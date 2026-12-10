@@ -4,7 +4,7 @@
 
 **Network discovery · Infrastructure inventory · Topology · Automation**
 
-[Русский](README_RU.md) | [Documentation](docs/en/README.md) | [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md)
+[Русский](README_RU.md) | [Documentation](docs/en/README.md) | [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md) | [Boosty](https://boosty.to/supus/about)
 
 ![Development status](https://img.shields.io/badge/status-Pre--Beta-orange)
 ![NetBox](https://img.shields.io/badge/integration-NetBox-blue)
@@ -84,6 +84,8 @@ Clean Installer 0.6.1 was published in the restricted distribution repository on
 Use only an isolated evaluation environment. Do not expose this build to the public Internet.
 
 ## Distribution and licensing
+
+**Official Boosty page:** [SUPUS Automation Center](https://boosty.to/supus/about) — project news, product information and planned paid release announcements. Purchasing is not yet available.
 
 This repository is intended for product documentation, announcements and support. Application source code and installation packages are not distributed here.
 

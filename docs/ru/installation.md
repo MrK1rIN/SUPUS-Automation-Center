@@ -18,18 +18,25 @@
 
 ## Подготовка и PREVIEW
 
-Получите `SUPUS_Clean_Installer_0.6.1_Protected.zip` и `SUPUS_Clean_Installer_0.6.1_Protected.sha256` по каналу распространения проекта. Внешний ZIP зашифрован AES-256; пароль предоставляется отдельно через [Boosty](https://boosty.to/supus/about) и не публикуется в GitHub. Внутренний установочный ZIP не изменён. Проверка SHA-256 обнаруживает изменения, но не заменяет цифровую подпись. На новой VM подготовьте закрытый рабочий каталог:
+Скачайте зашифрованный установщик и файл SHA-256 из [официального релиза SUPUS v0.6.1 Pre-Beta](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1). Внешний ZIP зашифрован AES-256; пароль предоставляется отдельно через [Boosty](https://boosty.to/supus/about) и не публикуется в GitHub. Внутренний установочный ZIP не изменён. Проверка SHA-256 обнаруживает изменения, но не заменяет цифровую подпись. На новой VM подготовьте закрытый рабочий каталог:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y python3 unzip iproute2 p7zip-full
+sudo apt-get install -y python3 unzip iproute2 p7zip-full wget
 umask 077
 mkdir -p "$HOME/supus-install-0.6.1"
 chmod 700 "$HOME/supus-install-0.6.1"
 cd "$HOME/supus-install-0.6.1"
 ```
 
-Поместите оба файла в этот каталог. Выполняйте следующие команды по порядку; при любой ошибке остановитесь. При распаковке 7-Zip запросит пароль интерактивно: не указывайте его в командной строке. Затем проверяется SHA-256 исходного ZIP по [BASELINE](../BASELINE.md) и внутренний манифест установщика.
+Скачайте оба файла в подготовленный каталог. Выполняйте команды по порядку; при любой ошибке остановитесь. При распаковке 7-Zip запросит пароль интерактивно: не указывайте его в командной строке. Затем проверяется SHA-256 исходного ZIP по [BASELINE](../BASELINE.md) и внутренний манифест установщика.
+
+```bash
+wget -O SUPUS_Clean_Installer_0.6.1_Protected.zip 'https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/supus-v0.6.1/SUPUS_Clean_Installer_0.6.1_Protected.zip' && \
+wget -O SUPUS_Clean_Installer_0.6.1_Protected.sha256 'https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/supus-v0.6.1/SUPUS_Clean_Installer_0.6.1_Protected.sha256'
+```
+
+Проверка и распаковка:
 
 ```bash
 sha256sum -c SUPUS_Clean_Installer_0.6.1_Protected.sha256

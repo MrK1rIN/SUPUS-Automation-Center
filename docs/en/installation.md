@@ -18,14 +18,23 @@ The owner previously reported successful installation of 0.6 on Ubuntu 22.04. On
 
 ## Preparation and PREVIEW
 
-Obtain the ZIP and SHA-256 file through the authorized channel. Compare the digest with [BASELINE](../BASELINE.md). Hash verification detects changes but does not replace a digital signature. On a fresh VM:
+Obtain `SUPUS_Clean_Installer_0.6.1_Protected.zip` and `SUPUS_Clean_Installer_0.6.1_Protected.sha256` through the project's distribution channel. The outer ZIP uses AES-256 encryption; the password is supplied separately through [Boosty](https://boosty.to/supus/about) and is not published on GitHub. The inner installer ZIP is unchanged. SHA-256 verification detects changes but does not replace a digital signature. On a fresh VM, prepare a private working directory:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y python3 unzip iproute2
-cd /tmp
-# Place the ZIP and matching .sha256 here
-sha256sum -c SUPUS_Clean_Installer_0.6.1.sha256
+sudo apt-get install -y python3 unzip iproute2 p7zip-full
+umask 077
+mkdir -p "$HOME/supus-install-0.6.1"
+chmod 700 "$HOME/supus-install-0.6.1"
+cd "$HOME/supus-install-0.6.1"
+```
+
+Place both files in this directory. Run the following commands in order; stop if any command fails. 7-Zip prompts for the password interactively: do not include it on the command line. The original ZIP is then verified against the SHA-256 in [BASELINE](../BASELINE.md), followed by the internal installer manifest.
+
+```bash
+sha256sum -c SUPUS_Clean_Installer_0.6.1_Protected.sha256
+7z x SUPUS_Clean_Installer_0.6.1_Protected.zip
+printf '%s\n' '40149a9747e273fd72581bd04cc74b3c4dbf06cf637cefd2321f43a1d162a2f7  SUPUS_Clean_Installer_0.6.1.zip' | sha256sum -c -
 unzip SUPUS_Clean_Installer_0.6.1.zip
 cd SUPUS_Installer_0.6.1
 sha256sum -c SHA256SUMS
@@ -70,11 +79,11 @@ systemctl is-active supus-sync.timer
 sudo nginx -t
 sudo reboot
 # After reconnecting, in the extracted installer directory:
-cd /tmp/SUPUS_Installer_0.6.1
+cd "$HOME/supus-install-0.6.1/SUPUS_Installer_0.6.1"
 sudo python3 -B verify_clean.py
 ```
 
-If /tmp has been cleared, extract the archive again without executing APPLY. verify_clean.py prompts for IPv4 and SUPUS credentials and checks the clean state. Do not use it as an empty-inventory criterion after ordinary synchronization. Keep the timer inactive until acceptance. Inspect the failed stage in `/var/log/supus-clean-installer-0.6.1-*.log` (0600). The 33/33 result refers to autonomous tests. The corrected installer deployment and live network inventory were separately accepted by the project owner on 10 December 2026. The checks above remain instructions for each new deployment; no individual reboot or verify_clean.py result is asserted by that acceptance alone.
+If the working directory has been deleted, extract the archive again using the instructions above without executing APPLY. verify_clean.py prompts for IPv4 and SUPUS credentials and checks the clean state. Do not use it as an empty-inventory criterion after ordinary synchronization. Keep the timer inactive until acceptance. Inspect the failed stage in `/var/log/supus-clean-installer-0.6.1-*.log` (0600). The 33/33 result refers to autonomous tests. The corrected installer deployment and live network inventory were separately accepted by the project owner on 10 December 2026. The checks above remain instructions for each new deployment; no individual reboot or verify_clean.py result is asserted by that acceptance alone.
 
 Next: [First setup](first-setup.md).
 

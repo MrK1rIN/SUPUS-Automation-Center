@@ -1,0 +1,52 @@
+SUPUS Clean Installer 0.6.1 — correction 2026-12-09
+Local tests; Python 3.13.5
+test_bundled_release (test_installer.TestInstaller.test_bundled_release) ... ok
+test_configuration (test_installer.TestInstaller.test_configuration) ... ok
+test_export (test_installer.TestInstaller.test_export) ... ok
+test_external_nmap_available (test_installer.TestInstaller.test_external_nmap_available) ... ok
+test_external_nmap_invalid (test_installer.TestInstaller.test_external_nmap_invalid) ... ok
+test_external_nmap_missing (test_installer.TestInstaller.test_external_nmap_missing) ... ok
+test_integrated_install_order (test_installer.TestInstaller.test_integrated_install_order) ... ok
+test_nginx (test_installer.TestInstaller.test_nginx) ... ok
+test_nmap_general_networks_from_fresh_configuration (test_installer.TestInstaller.test_nmap_general_networks_from_fresh_configuration) ... ok
+test_nmap_guard_order_and_constraints (test_installer.TestInstaller.test_nmap_guard_order_and_constraints) ... ok
+test_nmap_not_in_automatic_apt (test_installer.TestInstaller.test_nmap_not_in_automatic_apt) ... ok
+test_password_and_catalog (test_installer.TestInstaller.test_password_and_catalog) ... ok
+test_path_policy (test_installer.TestInstaller.test_path_policy) ... ok
+test_plugin_free_config (test_installer.TestInstaller.test_plugin_free_config) ... ok
+test_runtime_real_payload (test_installer.TestInstaller.test_runtime_real_payload) ... ok
+test_runtime_reject_symlink (test_installer.TestInstaller.test_runtime_reject_symlink) ... ok
+test_runtime_reject_unsafe_permissions (test_installer.TestInstaller.test_runtime_reject_unsafe_permissions) ... ok
+test_web_probe (test_installer.TestInstaller.test_web_probe) ... ok
+test_generated_apply_existing_catalog (test_catalog.CatalogLockRegression.test_generated_apply_existing_catalog) ... ok
+test_generated_preview_populated_catalog (test_catalog.CatalogLockRegression.test_generated_preview_populated_catalog) ... ok
+test_generated_verify_missing_template_fails (test_catalog.CatalogLockRegression.test_generated_verify_missing_template_fails) ... ok
+test_generated_verify_populated_catalog (test_catalog.CatalogLockRegression.test_generated_verify_populated_catalog) ... ok
+test_read_query_never_locks (test_catalog.CatalogLockRegression.test_read_query_never_locks) ... ok
+test_write_query_locks_only_self (test_catalog.CatalogLockRegression.test_write_query_locks_only_self) ... ok
+test_ambiguous_model (test_catalog.CatalogTest.test_ambiguous_model) ... ok
+test_conflicting_ports (test_catalog.CatalogTest.test_conflicting_ports) ... ok
+test_counts (test_catalog.CatalogTest.test_counts) ... ok
+test_django_code (test_catalog.CatalogTest.test_django_code) ... ok
+test_existing_rm_alias (test_catalog.CatalogTest.test_existing_rm_alias) ... ok
+test_original_models (test_catalog.CatalogTest.test_original_models) ... ok
+test_physical_qsfp_and_management (test_catalog.CatalogTest.test_physical_qsfp_and_management) ... ok
+test_port_idempotence (test_catalog.CatalogTest.test_port_idempotence) ... ok
+test_slug_conflict (test_catalog.CatalogTest.test_slug_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 2.693s
+
+OK
+EXTERNAL NMAP: PASS (administrator-provided; not installed by SUPUS)
+RUNTIME INITIALIZATION: PASS 8 directories; 2 files
+
+CONFIG DIFF PASS: exactly one key removed; other 103 values identical with fixed salt.
+PAYLOAD BYTE IDENTITY PASS: full nested ZIP unchanged from original 0.6.1 (233 source files).
+No actual installation, NetBox writes, service restart or network scans.
+PACKAGE SHA256 PASS: 15 files
+PAYLOAD VERIFIED: 233 source files; plugins: []
+LOCALIZATION: 2675 keys x 19 PASS
+AUTHORSHIP / SOURCE SYNTAX: PASS
+CATALOG STATIC PASS: 50 models; 730 interface templates
+PAYLOAD PREVIEW PASS; no installation changes. --apply only on a clean isolated VM.

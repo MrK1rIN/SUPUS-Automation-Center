@@ -43,6 +43,6 @@ Save settings; the API requests a restart for changes other than language. When 
 
 After successful manual acceptance, configure Scheduler. Allowed interval: whole minutes from 5 minutes to 7 days. Initial timer disabled, interval 15 minutes. Avoid overlapping manual and scheduled runs; disable the timer before maintenance and wait for any active process to finish. Stopping a process is not a rollback of completed writes.
 
-[Full HD setup video](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0) (private release, demonstration data).
+[Full HD setup video](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0) (English, demonstration data).
 
 **Sources:** `core/inventory/devices.py`, `core/drivers/registry.py`, `core/drivers/mikrotik/api.py`, `core/drivers/generic_snmp/snmp.py`, `core/discovery/network_profiles.py`, `main.py`, `core/discovery/wifi_sync.py`, `core/printers/printer_pipeline.py`, `web/settings_api.py`, `core/switching/sync_safety_gate.py`.

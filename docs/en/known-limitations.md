@@ -2,7 +2,7 @@
 
 [Documentation](README.md) · [Baseline and acceptance](../BASELINE.md) · [Safety](safety-mechanisms.md) · [Troubleshooting](troubleshooting.md)
 
-Applies to corrected Clean Installer 0.6.1 (9 December 2026), not a promise about later versions. Corrected Clean Installer 0.6.1: installation, access to NetBox and SUPUS, and live network inventory on a new VM accepted by the project owner on 10 December 2026. Public release authorization, live hardware regression, full security and license clearance are separate. Use only in an authorized isolated evaluation environment until those gates are closed.
+These limitations apply to [Clean Installer 0.6.1 Pre-Beta](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1), published on 11 December 2026. The owner confirmed installation and initial live inventory on a fresh VM on 10 December. Use this build only in an isolated evaluation environment with authorization from the network owner.
 
 ## 1. Deployment and compatibility
 
@@ -10,7 +10,7 @@ Applies to corrected Clean Installer 0.6.1 (9 December 2026), not a promise abou
 | --- | --- |
 | Installation | Fresh VM only; preflight rejects existing NetBox/SUPUS and certain existing OS configurations. No upgrade, in-place migration or automatic uninstall/rollback workflow is supplied |
 | OS | Preflight allows Ubuntu 22.04 and 24.04 LTS. Successful 0.6 installation on 22.04 was previously reported; corrected 0.6.1 deployment and live inventory on a new VM accepted by the owner. The tested VM OS/version and separate reboot evidence were not supplied; 24.04 validation remains separate |
-| NetBox | Fixed at 4.4.5 with no additional plugins. Other NetBox versions, plugin combinations and external deployments are not certified by this installer acceptance |
+| NetBox | Version 4.4.5 without additional plugins. Support for newer versions is on the [roadmap](../../ROADMAP.md). External deployments and other plugin combinations remain unverified |
 | Access | IPv4 on the selected interface and private authorized subnet; hostname requires client DNS/hosts and trusted local CA. No public Internet exposure supported by this evaluation guide |
 | Dependencies | Nmap must be installed separately; missing executable blocks APPLY. The installer fetches other components; version constraints do not constitute an installed SBOM or offline installer |
 | Hardware | MikroTik and Generic SNMP switch drivers only; 50 models and 730 templates are a catalog, not firmware certification. Generic agents may expose incomplete IF-MIB/FDB/LLDP data |
@@ -38,14 +38,14 @@ These are known findings from the packaged release audit and inspected source, n
 
 | Item | Status and implication |
 | --- | --- |
-| NetBox 4.4.5 | Packaged audit identifies CVE-2026-29514 / GHSA-f249-4qx6-hg68 as affecting this baseline. Reverify upstream advisory, fixed versions and SUPUS compatibility in the separate security review before public distribution; no new advisory verification in RC5 |
+| NetBox 4.4.5 | This version is affected by [CVE-2026-29514](https://github.com/advisories/GHSA-f249-4qx6-hg68). The [NetBox 4.6.1 release notes](https://github.com/netbox-community/netbox/releases/tag/v4.6.1) document a fix. SUPUS compatibility with 4.6.1 remains unverified |
 | Service privilege | `supus-web.service` runs as root; `supus-sync.service` has no separate `User=`. Review least privilege, helper and restart/timer permissions before production |
 | TLS | NetBox client `session.verify=False`; fresh default API is loopback HTTP. Remote HTTPS would lack certificate verification on that client path. Use trusted HTTPS for client access; never expose backend ports or disable trust checks as a workaround |
 | Management protocols | RouterOS API connection and SNMP v1/v2c should stay in restricted management networks; do not assume port 8729 makes the existing driver TLS-capable. Use minimal read permissions and protected credentials |
 | Secrets | `.env`, settings backups, database dump, generated credentials and CA private key are sensitive. Protect runtime reports and Git history against disclosure. No signed release is provided; SHA-256 is integrity, not publisher authentication |
 | Dependencies | Full installed SBOM, current vulnerability/patch review and resolved dependency verification pending. Static source audit and isolated test deployment do not replace these |
-| License | Draft SUPUS terms are not approved. Packaged third-party notices flag librouteros GPL-2.0-or-later and Nmap NPSL compatibility questions. Separate Nmap installation is a packaging decision, not a guarantee of legal clearance. Final license and distribution model require review |
-| Public presentation | Confidentiality and soundtrack rights for earlier promotional media remain separate publication checks; internal demo availability does not authorize public release |
+| License | The [Pre-Beta 0.6.1 license](../../LICENSE.md) applies to original SUPUS components. Compatibility with the GPL-2.0-or-later terms of librouteros and Nmap licensing conditions requires separate review. See the bundled `THIRD_PARTY_NOTICES.md` |
+| Public presentation | IP and MAC addresses in the screenshots have been anonymized. Soundtrack changes are planned for the two promotional videos |
 
 ## 4. Administrative lifecycle
 
@@ -59,9 +59,9 @@ Settings and printer backups are partial snapshots, not a comprehensive recovery
 | Local installer tests | 33/33 in packaged report (historical run, not 33 live VM tests) |
 | Corrected 0.6.1 GitHub download, new-VM installation and access to both interfaces | ACCEPTED by owner, 2026-12-10 |
 | Live network inventory | ACCEPTED by owner, 2026-12-10 |
-| 16 bilingual technical subjects | Prepared in RC5, acceptance status updated in RC6; review/approval pending |
+| 16 bilingual technical subjects | [Published in English and Russian](../README.md) |
 | Post-reboot evidence, detailed identity/topology regression beyond the accepted inventory run, backup/restore/uninstall rehearsal | Not independently established by this documentation revision |
-| Security and licensing | Separate acceptance pending |
-| Public release | Not authorized by documentation completion |
+| Security and third-party licenses | Full review pending |
+| Public release | [Pre-Beta 0.6.1](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) published on 11 December 2026 |
 
-**Sources:** corrected `install.py`, `README_RU.md`, `RELEASE_AUDIT_RU.md` and `THIRD_PARTY_NOTICES.md`, `TEST_RESULTS.txt`; `main.py`, `core/discovery/network_profiles.py`, `core/integrations/netbox.py`, `core/switching/sync_safety_gate.py`, `core/monitoring/zabbix_monitor.py`, `web/settings_api.py`; implementation references throughout this documentation. External advisory reference as recorded by the packaged audit: https://github.com/advisories/GHSA-f249-4qx6-hg68. No new advisory or license verification was performed here.
+**Sources:** corrected `install.py`, `README_RU.md`, `RELEASE_AUDIT_RU.md` and `THIRD_PARTY_NOTICES.md`, `TEST_RESULTS.txt`; `main.py`, `core/discovery/network_profiles.py`, `core/integrations/netbox.py`, `core/switching/sync_safety_gate.py`, `core/monitoring/zabbix_monitor.py`, `web/settings_api.py`; implementation references throughout this documentation. Section 3 links to the advisory and upstream fix.

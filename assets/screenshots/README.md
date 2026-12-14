@@ -2,9 +2,7 @@
 
 [English overview](../../README.md) · [Русское описание](../../README_RU.md)
 
-**Status: ten images approved for private review. Public release clearance is pending.**
-
-The gallery uses edited screenshots based on the running SUPUS interface. Selected identifiers and values have been replaced for demonstration; the images are not unmodified diagnostic evidence or proof of a clean installation.
+These ten screenshots show the running SUPUS interface. IP and MAC addresses have been anonymized. Selected values have been replaced with sample data for demonstration.
 
 Select an image to open the full-size file.
 
@@ -31,8 +29,8 @@ Select an image to open the full-size file.
 | [09-topology-overview.png](09-topology-overview.png) | Network equipment overview |
 | [10-topology-branches.png](10-topology-branches.png) | Switch branch topology |
 
-## Publication review
+## About the examples
 
-Keep the approved PNG files unchanged until a separate correction is authorized. Before changing repository visibility, review all images and the complete Git history for residual network identifiers and other confidential data. The dashboard requires an additional privacy check. Topology screenshots also require clearance for external distribution.
+The language menu in screenshot 07 shows the Russian locale as `Russian (ru)`. Versions displayed inside the application identify interface components. Clean Installer 0.6.1 is the installer version.
 
-Do not interpret the displayed status values, warnings or errors as current system health.
+Status values, warnings and errors illustrate how the interface reports results. They do not describe the current health of an installation.

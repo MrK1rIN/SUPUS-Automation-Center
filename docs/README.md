@@ -1,23 +1,17 @@
 # SUPUS Technical Documentation 1.0 RC6
 
-[English](en/README.md) · [Русский](ru/README.md) · [Baseline and status](BASELINE.md)
+[English](en/README.md) · [Русский](ru/README.md) · [Release / Релиз](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) · [License / Лицензия](../LICENSE.md)
 
-On 10 December 2026, the project owner confirmed successful end-to-end testing of corrected Clean Installer 0.6.1 on a new VM: the installer was downloaded from GitHub using wget, installation completed normally, both NetBox and SUPUS were accessible, and live network inventory was performed successfully. Deployment and initial operational validation: ACCEPTED. Documentation approval and public release authorization remain separate.
+**Clean Installer 0.6.1 · Pre-Beta** was published on 11 December 2026. Its 16 guides in each language cover installation, inventory, topology, configuration, operation and recovery. The installer deploys NetBox 4.4.5 on a fresh VM. Use an isolated test environment.
 
-10.12.2026 владелец проекта подтвердил успешную сквозную проверку исправленного Clean Installer 0.6.1 на новой VM: установщик скачан с GitHub через wget, установка прошла штатно, получен доступ к NetBox и SUPUS, успешно выполнена инвентаризация реальной сети. Развёртывание и первоначальная эксплуатационная проверка: ACCEPTED. Утверждение документации и публичный релиз остаются отдельными этапами.
+**Clean Installer 0.6.1 · Pre-Beta** опубликован 11 декабря 2026 года. На каждом языке доступно 16 руководств по установке, инвентаризации, топологии, настройке, эксплуатации и восстановлению. Установщик разворачивает NetBox 4.4.5 на чистой виртуальной машине. Используйте изолированный тестовый стенд.
 
-RC3 adds bilingual Discovery Engine, Device Identity & IPAM, Network Topology and Safety Mechanisms references.
+| English | Русский |
+| --- | --- |
+| [Install and verify SUPUS](en/installation.md) | [Установить и проверить SUPUS](ru/installation.md) |
+| [Configure the first switch](en/first-setup.md) | [Настроить первый коммутатор](ru/first-setup.md) |
+| [Check hardware support](en/supported-hardware.md) | [Проверить поддержку оборудования](ru/supported-hardware.md) |
+| [Review known limitations](en/known-limitations.md) | [Изучить ограничения сборки](ru/known-limitations.md) |
+| [All 16 guides](en/README.md) | [Все 16 руководств](ru/README.md) |
 
-RC3 добавляет двуязычные описания обнаружения, идентификации и IPAM, топологии и механизмов безопасности.
-
-RC4 adds bilingual Supported Hardware, Integrations, Administrator Guide and Troubleshooting. See the integration reference for confirmed Zabbix runtime limits.
-
-RC4 добавляет двуязычные разделы оборудования, интеграций, эксплуатации и устранения неисправностей. Уточнённые ограничения runtime Zabbix приведены в справочнике интеграций.
-
-RC5 completes all 16 bilingual subject manuals with Backup & Recovery, Uninstallation Guide and Known Limitations. Complete review candidate; administrative recovery and removal rehearsal, security and licensing are separate acceptance gates.
-
-RC5 завершает все 16 двуязычных тематических руководств разделами резервирования, удаления и ограничений. Полный кандидат на утверждение; испытания восстановления/удаления, безопасность и лицензирование остаются отдельными этапами.
-
-RC6 records the successful deployment and live inventory acceptance without changing the technical scope or installer version.
-
-RC6 фиксирует успешную приёмку развёртывания и инвентаризации без изменения технического содержания и версии установщика.
+[Checksums and testing history / Контрольные суммы и результаты проверок](BASELINE.md) · [Roadmap / План развития](../ROADMAP.md)

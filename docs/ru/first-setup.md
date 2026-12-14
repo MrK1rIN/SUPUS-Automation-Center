@@ -43,6 +43,6 @@ Generic SNMP использует SNMP v2c, MikroTik API в данном код�
 
 После успешной ручной проверки выбрать Scheduler; разрешённый интервал — целые минуты от 5 минут до 7 суток. Исходный таймер выключен, интервал 15 минут. Не допускать пересечения ручного и запланированного Sync; перед обслуживанием отключить таймер и дождаться завершения активного процесса. Не считать остановку процесса откатом выполненных записей.
 
-[Видеоинструкция Full HD](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0) (приватный релиз, демонстрационные данные).
+[Видеоинструкция Full HD](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0) (на английском языке, с демонстрационными данными).
 
 **Источники:** `core/inventory/devices.py`, `core/drivers/registry.py`, `core/drivers/mikrotik/api.py`, `core/drivers/generic_snmp/snmp.py`, `core/discovery/network_profiles.py`, `main.py`, `core/discovery/wifi_sync.py`, `core/printers/printer_pipeline.py`, `web/settings_api.py`, `core/switching/sync_safety_gate.py`.

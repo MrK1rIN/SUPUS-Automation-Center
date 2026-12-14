@@ -1,6 +1,8 @@
 # Technical Documentation 1.0 RC6
 
-Исправленный Clean Installer 0.6.1: установка, доступ к NetBox и SUPUS и инвентаризация реальной сети на новой VM приняты владельцем проекта 10.12.2026. Остальные этапы релизной приёмки сохраняются отдельно. [Source baseline / Исходная сборка](../BASELINE.md)
+[Clean Installer 0.6.1 · Pre-Beta](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) опубликован 11 декабря 2026 года. Для установки нужна чистая VM. В эту сборку входит автоматическое развёртывание NetBox 4.4.5. Поддержка новых версий запланирована.
+
+[Лицензия](../../LICENSE.md) · [Контрольные суммы и проверки](../BASELINE.md) · [План развития](../../ROADMAP.md) · [О проекте](../../README_RU.md)
 
 - [Установка и приёмка](installation.md)
 - [Первоначальная настройка](first-setup.md)

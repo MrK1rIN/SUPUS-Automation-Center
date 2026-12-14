@@ -1,13 +1,14 @@
 # Support
 
-SUPUS is in restricted Pre-Beta evaluation. General public support and response-time commitments have not been established.
+## Access to Clean Installer 0.6.1
 
-For authorized evaluation users, use repository Issues for non-sensitive questions and reproducible defects when available.
+The [GitHub release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) includes the encrypted installer and checksum. The [Pre-Beta license](LICENSE.md) costs **RUB 5,000**. See the [access details](https://boosty.to/supus/posts/bd048c76-1ced-48ad-b3c0-c17be89bc0ee) and the [paid Boosty post](https://boosty.to/supus/posts/f367e875-4c07-4cf1-a0ed-69089c6400c6). Keep the archive password confidential.
 
-Include the installer version, operating system, NetBox version, affected component, expected behavior, actual behavior and sanitized logs.
+- [Installation](docs/en/installation.md) · [First setup](docs/en/first-setup.md) · [Troubleshooting](docs/en/troubleshooting.md)
+- [Установка](docs/ru/installation.md) · [Первая настройка](docs/ru/first-setup.md) · [Диагностика](docs/ru/troubleshooting.md)
 
-Never include passwords, tokens, SNMP communities, private keys, internal hostnames, real IP inventories, customer data or complete production exports.
+## Reporting a problem
 
-For vulnerabilities, follow [SECURITY.md](SECURITY.md).
+Use [GitHub Issues](https://github.com/MrK1rIN/SUPUS-Automation-Center/issues) for non-sensitive questions and reproducible defects. Include the installer version, operating system, NetBox version, affected component, expected behavior, actual behavior and sanitized logs. The Pre-Beta has no guaranteed response time.
 
-Public download and commercial access arrangements are not yet finalized.
+Keep archive passwords, private download credentials, tokens, SNMP communities, private keys, internal hostnames, real IP inventories, customer data and production exports out of public reports. For vulnerabilities, follow [SECURITY.md](SECURITY.md).

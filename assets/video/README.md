@@ -2,7 +2,7 @@
 
 ## SUPUS Commercial 9.0 — English Synchronized Edition
 
-Approved by the project owner on 9 December 2026 for storage in the private documentation repository.
+The project owner approved this edition on 9 December 2026.
 
 | Property | Value |
 | --- | --- |
@@ -34,17 +34,17 @@ Git blob SHA-1: `15a9de6e282e1eeee480ebfd15d6046096fbe2b0`.
 
 ## Publication status
 
-The approved video has been uploaded to the private repository. Its byte size and Git blob SHA-1 match the approved local MP4; the SHA-256 reference was also verified against that local file.
+The repository copy matches the recorded byte size and Git blob SHA-1 of the original MP4. The SHA-256 above identifies the original file.
 
 [Watch or download the approved MP4](SUPUS_Commercial_9_0_English_Synchronized_1080p30.mp4).
 
- Public distribution is not yet authorized. Before public release, confirm the necessary rights to use the soundtrack in promotional videos and review the video for residual confidential information.
+The project plans to replace the music in SUPUS Commercial and SUPUS Product Travel. The current files still use the tracks listed here. Rights to the recordings remain with their respective holders. This page does not grant permission to reuse them.
 
 ## SUPUS Product Travel 1.1 — English GitHub Edition
 
 https://github.com/user-attachments/assets/7917392f-8970-4a0b-bbc5-b9fa2383a631
 
-The project owner approved Product Travel 1.1 for private review. The optimized playback edition was supplied as a GitHub video attachment.
+The optimized playback edition is available as a GitHub video attachment.
 
 | Property | Value |
 | --- | --- |
@@ -58,7 +58,7 @@ The project owner approved Product Travel 1.1 for private review. The optimized 
 
 The walkthrough demonstrates 11 functional sections and all 16 settings tabs using original interface components with simulated API responses. The optimized video is referenced by its attachment URL; the full-quality Product Travel MP4 is not added to the repository by this commit. The project owner confirmed browser playback. Attachment integrity has not been independently verified.
 
-Public distribution requires soundtrack rights confirmation and a confidentiality review.
+A soundtrack change is planned for a future revision. The current recording is listed above.
 
 ## SUPUS First Setup Guide 1.0 — English Corrected Edition
 
@@ -86,6 +86,6 @@ SHA-256:
 144489c83ada550e7256328dcab77b2c97642c8c8ab2989cc1d98c8f0e9fb431
 ```
 
-Available for private review; public distribution remains subject to project release acceptance and confidentiality review.
+The setup guide was published under the [media-v1.0 tag](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0) on 10 December 2026.
 
 [Product overview](../../README.md) · [Русское описание](../../README_RU.md)

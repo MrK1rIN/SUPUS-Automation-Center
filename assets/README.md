@@ -1,11 +1,9 @@
-# Product media
+# SUPUS media
 
-- [Visual identity and original assets](branding/README.md): main banner, brandbook and promotional illustration.
-- [Interface gallery](screenshots/README.md): ten approved interface images for private review.
-- [Video materials](video/README.md): approved English Commercial 9.0 and Product Travel 1.1, with GitHub inline playback; public soundtrack clearance is pending.
+[Project overview](../README.md) · [Русское описание](../README_RU.md)
 
-Promotional illustrations are distinct from edited application screenshots. The gallery is based on the actual interface and includes demonstration substitutions.
+- [Visual identity](branding/README.md) includes the banner, brandbook and promotional illustrations.
+- [Interface gallery](screenshots/README.md) contains ten screenshots of the running interface with anonymized IP and MAC addresses and selected demonstration values.
+- [Video guide](video/README.md) covers the product overview, interface walkthrough and first setup guide. The two promotional videos will receive new soundtracks in a future revision.
 
-Before public release, complete the confidentiality review of the images and Git history, including real IP addresses, MAC addresses, device names, network topology details, usernames, credentials and organization identifiers.
-
-The repository remains private while the materials are under review. No application source code or installation packages are stored here.
+The [installer release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) is separate from the [setup video](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/media-v1.0).

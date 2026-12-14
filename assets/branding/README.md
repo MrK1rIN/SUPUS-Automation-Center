@@ -44,7 +44,7 @@ All three approved PNG assets are uploaded and verified against the original fil
 
 ![SUPUS social preview artwork](supus-social-preview.png)
 
-The artwork is ready. Repository-level Social Preview configuration is deferred until authorized public launch. GitHub allows first-time upload of a social preview image for public repositories; private repositories can upload an image if one was previously configured. See [GitHub documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview). Do not change visibility solely to configure this image.
+The social preview asset is available above. See [GitHub’s instructions for setting a repository preview](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview).
 
 ### SHA-256 integrity reference
 

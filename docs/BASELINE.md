@@ -1,14 +1,27 @@
 # Technical Documentation 1.0 RC6 — source baseline
 
-- Product: SUPUS Automation Center
-- Author of application: Subbotin Kirill (Mr.K1rIN)
-- Documentation status: complete sixth review candidate (RC6), 2026-12-10. Corrected installer deployment and initial live inventory accepted by the project owner; documentation and public release acceptance remain separate.
-- Baseline: SUPUS Clean Installer 0.6.1 corrected 2026-12-09; NetBox 4.4.5; no plugins.
-- Package SHA-256: `40149a9747e273fd72581bd04cc74b3c4dbf06cf637cefd2321f43a1d162a2f7`
-- Internal SHA256SUMS reverified for all 15 listed members in the RC2 documentation revision; the archive also contains SHA256SUMS itself.
-- The included test report records 33/33 local tests. The project owner separately accepted corrected 0.6.1 deployment and live network inventory on 2026-12-10. No independent VM inspection or installer execution was performed by the documentation author for RC6.
-- Scope: 103 generated .env settings, 165 Python files, installation, first setup and architecture. Values sourced from isolated execution of the installer configuration function with synthetic inputs; no application import, network scan, service start or writes to NetBox. Built-in settings help is distinguished from verified runtime effects. Static file index includes tests/tools and compatibility wrappers.
-- No production credentials, application code or payload are included in this documentation bundle. The existing private GitHub docs were read but not modified.
+[SUPUS Automation Center · Clean Installer 0.6.1 Pre-Beta](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) · [License / Лицензия](../LICENSE.md)
+
+Author of SUPUS Automation Center — Subbotin Kirill (Mr.K1rIN).
+
+The installer was corrected on 9 December 2026, tested by the project owner on 10 December and published on 11 December. Documentation 1.0 RC6 describes that corrected build with NetBox 4.4.5 and no NetBox plugins.
+
+Установщик исправлен 9 декабря 2026 года. Владелец проверил сборку 10 декабря и опубликовал её 11 декабря. Документация 1.0 RC6 описывает исправленный установщик с NetBox 4.4.5 без плагинов.
+
+## SHA-256
+
+| Archive / Архив | SHA-256 |
+| --- | --- |
+| Encrypted download / Зашифрованный файл `SUPUS_Clean_Installer_0.6.1_Protected.zip` | `45c94e9ed2d6ecc35505779f62aef676413a21708a1bcb4f675e18b68b35e8c1` |
+| Inner archive / Внутренний файл `SUPUS_Clean_Installer_0.6.1.zip` | `40149a9747e273fd72581bd04cc74b3c4dbf06cf637cefd2321f43a1d162a2f7` |
+
+Verify the downloaded ZIP before entering the password. After extraction, verify the inner archive, then all 15 files in `SHA256SUMS`. See [installation](en/installation.md).
+
+Сверьте скачанный ZIP до ввода пароля. После распаковки проверьте внутренний архив и все 15 файлов из `SHA256SUMS`. См. [инструкцию по установке](ru/installation.md).
+
+## Documentation scope
+
+The configuration reference covers 103 generated settings and the index lists 165 Python files, including tools, tests and compatibility wrappers. The reference was prepared using synthetic inputs without issuing network scans, starting services or writing to NetBox. The test report records 33 local tests. The owner’s live deployment check is separate.
 
 ## Acceptance / open work
 
@@ -22,18 +35,24 @@
 | SUPUS access | PASS — owner-confirmed |
 | Live network inventory | PASS — owner-confirmed |
 
-Release tested: [v0.6.1-pre-beta](https://github.com/MrK1rIN/SUPUS/releases/tag/v0.6.1-pre-beta).
+The owner tested the restricted build tagged `v0.6.1-pre-beta`. The [public release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) uses the tag `supus-v0.6.1` and an encrypted outer archive.
 
-**Open:** separate post-reboot/service persistence evidence; Ubuntu 24.04 deployment validation; comprehensive consumer-level settings audit; detailed identity/IPAM/topology/safety regression beyond the accepted inventory run; backup/recovery/uninstallation validation; full security and licensing review. All 16 subject manuals are now prepared; restore/removal rehearsal remains open. No untested destructive uninstall or restore command is supplied. This is documentation preparation, not release authorization.
+**Further testing** covers persistence after reboot, Ubuntu 24.04, runtime configuration behavior, device identity, IPAM, topology, recovery and removal. Security and third-party license compatibility still require review.
 
 ## Статус приёмки (RU)
 
 - 10.12.2026 владелец проекта подтвердил успешную сквозную проверку исправленного Clean Installer 0.6.1 на новой VM: установщик скачан с GitHub через wget, установка прошла штатно, получен доступ к NetBox и SUPUS, успешно выполнена инвентаризация реальной сети. Этап развёртывания и первоначальной эксплуатационной проверки закрыт по решению владельца (ACCEPTED).
-- Релиз [v0.6.1-pre-beta](https://github.com/MrK1rIN/SUPUS/releases/tag/v0.6.1-pre-beta). Все пять этапов — скачивание wget, установка, доступ к NetBox, доступ к SUPUS, инвентаризация — PASS по подтверждению владельца.
+- Владелец проверял сборку с тегом `v0.6.1-pre-beta`. [Публичный релиз](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) имеет тег `supus-v0.6.1` и зашифрованный внешний архив.
 - 33/33 — результат автономных тестов из отчёта сборки, не число проверок на VM.
 - Версия ОС конкретной VM, результаты отдельной проверки после перезагрузки, подробные журналы и количественные итоги инвентаризации не предоставлены. Эта приёмка не означает сертификацию всех ОС, моделей оборудования, опциональных интеграций и регрессионных сценариев безопасности.
-- Проверка Ubuntu 24.04, утверждение полного комплекта документации, безопасность, лицензирование и разрешение публичного релиза остаются отдельными этапами.
+- Остаются проверки Ubuntu 24.04, восстановления, удаления, безопасности и совместимости лицензий сторонних компонентов.
 - Версия установщика, SHA-256 и исходный код не изменены. RC6 — номер редакции документации, а не установщика.
+
+## Revision history / История редакций
+
+The following entries record checks at the time of each documentation revision, before the public release. See the beginning of this page for the current package and checksums.
+
+Ниже приведена история проверок до публичного релиза. Ссылку на выпущенную сборку и её контрольные суммы см. в начале страницы.
 
 ## RC3 scope addition / дополнение RC3
 

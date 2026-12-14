@@ -18,7 +18,11 @@ The owner previously reported successful installation of 0.6 on Ubuntu 22.04. On
 
 ## Preparation and PREVIEW
 
-Download the encrypted installer and SHA-256 file from the [official SUPUS v0.6.1 Pre-Beta release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1). The outer ZIP uses AES-256 encryption; the password is supplied separately through [Boosty](https://boosty.to/supus/about) and is not published on GitHub. The inner installer ZIP is unchanged. SHA-256 verification detects changes but does not replace a digital signature. On a fresh VM, prepare a private working directory:
+Before purchasing, read the [SUPUS license](../../LICENSE.md) and [access details in Russian](https://boosty.to/supus/posts/bd048c76-1ced-48ad-b3c0-c17be89bc0ee). The Pre-Beta 0.6.1 license costs **RUB 5,000**. The published agreement applies to this build. The `LICENSE_DRAFT.txt` file inside the archive is an earlier draft.
+
+The [public release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) contains the encrypted ZIP and checksum file. The password is supplied separately through a [paid Boosty post](https://boosty.to/supus/posts/f367e875-4c07-4cf1-a0ed-69089c6400c6). Do not publish it, share it with third parties or include it in commands, reports or support requests.
+
+The outer ZIP uses AES-256 encryption. Checksums verify file integrity. This release has no digital signature. Prepare a private working directory on a fresh VM.
 
 ```bash
 sudo apt-get update
@@ -29,14 +33,14 @@ chmod 700 "$HOME/supus-install-0.6.1"
 cd "$HOME/supus-install-0.6.1"
 ```
 
-Download both files into the prepared directory. Run the commands in order; stop if any command fails. 7-Zip prompts for the password interactively: do not include it on the command line. The original ZIP is then verified against the SHA-256 in [BASELINE](../BASELINE.md), followed by the internal installer manifest.
+Download both files to the prepared directory. Run the commands in order and stop if a check fails. Enter the password at the interactive 7-Zip prompt. Compare both SHA-256 values with the [release checksums](../BASELINE.md) and verify the installer manifest.
 
 ```bash
 wget -O SUPUS_Clean_Installer_0.6.1_Protected.zip 'https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/supus-v0.6.1/SUPUS_Clean_Installer_0.6.1_Protected.zip' && \
 wget -O SUPUS_Clean_Installer_0.6.1_Protected.sha256 'https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/download/supus-v0.6.1/SUPUS_Clean_Installer_0.6.1_Protected.sha256'
 ```
 
-Verification and extraction:
+Verify the files, extract the archives and run PREVIEW.
 
 ```bash
 sha256sum -c SUPUS_Clean_Installer_0.6.1_Protected.sha256
@@ -78,17 +82,30 @@ NetBox: `https://<IPv4>/`. SUPUS: `https://<IPv4>/supus/` or `https://<hostname>
 
 Initial credentials are saved in `/root/SUPUS-install-credentials.txt` (0600) and printed to the terminal. Transfer them to a protected secret manager and delete the plaintext file after verifying recovery. Never send that file, `.env` or private TLS keys to support. NetBox and SUPUS have separate logins.
 
-## Post-reboot acceptance (before the first Sync)
+## Service checks and reboot before the first Sync
+
+Check all six services, the timer and the Nginx configuration.
 
 ```bash
 systemctl is-active postgresql redis-server netbox netbox-rq nginx supus-web
-systemctl is-active supus-sync.timer
+systemctl show supus-sync.timer -p ActiveState -p UnitFileState
 sudo nginx -t
+```
+
+The first command must print six lines of `active`. Expect `ActiveState=inactive` and `UnitFileState=disabled` for the timer. If a service is inactive, the timer is enabled or Nginx reports an error, investigate before proceeding. Once all checks pass, reboot the VM.
+
+```bash
 sudo reboot
-# After reconnecting, in the extracted installer directory:
+```
+
+After reconnecting, verify the clean installation before configuring discovery or running the first Sync.
+
+```bash
 cd "$HOME/supus-install-0.6.1/SUPUS_Installer_0.6.1"
 sudo python3 -B verify_clean.py
 ```
+
+Look for `POST-REBOOT CLEAN ACCEPTANCE: PASS` in the output.
 
 If the working directory has been deleted, extract the archive again using the instructions above without executing APPLY. verify_clean.py prompts for IPv4 and SUPUS credentials and checks the clean state. Do not use it as an empty-inventory criterion after ordinary synchronization. Keep the timer inactive until acceptance. Inspect the failed stage in `/var/log/supus-clean-installer-0.6.1-*.log` (0600). The 33/33 result refers to autonomous tests. The corrected installer deployment and live network inventory were separately accepted by the project owner on 10 December 2026. The checks above remain instructions for each new deployment; no individual reboot or verify_clean.py result is asserted by that acceptance alone.
 

@@ -44,7 +44,7 @@ These are known findings from the packaged release audit and inspected source, n
 | Management protocols | RouterOS API connection and SNMP v1/v2c should stay in restricted management networks; do not assume port 8729 makes the existing driver TLS-capable. Use minimal read permissions and protected credentials |
 | Secrets | `.env`, settings backups, database dump, generated credentials and CA private key are sensitive. Protect runtime reports and Git history against disclosure. No signed release is provided; SHA-256 is integrity, not publisher authentication |
 | Dependencies | Full installed SBOM, current vulnerability/patch review and resolved dependency verification pending. Static source audit and isolated test deployment do not replace these |
-| License | The [Pre-Beta 0.6.1 license](../../LICENSE.md) applies to original SUPUS components. Compatibility with the GPL-2.0-or-later terms of librouteros and Nmap licensing conditions requires separate review. See the bundled `THIRD_PARTY_NOTICES.md` |
+| License | The [SUPUS license](../../LICENSE.md) applies worldwide and includes all future updates and new versions of SUPUS. Compatibility with the GPL-2.0-or-later terms of librouteros and Nmap licensing conditions requires separate review. See the bundled `THIRD_PARTY_NOTICES.md` |
 | Public presentation | IP and MAC addresses in the screenshots have been anonymized. Soundtrack changes are planned for the two promotional videos |
 
 ## 4. Administrative lifecycle

@@ -14,7 +14,9 @@ SUPUS automates network inventory in NetBox. Use switch data to find a device’
 
 ## Clean Installer 0.6.1 · Pre-Beta
 
-**[Released on 11 December 2026](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) · License price — RUB 5,000**
+**[Released on 11 December 2026](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) · One-time payment — RUB 5,000**
+
+The [SUPUS license](LICENSE.md) applies worldwide. One purchase covers all official updates and new versions for the lifetime of the project. This includes upgrades from Pre-Beta. No subscription or renewal is required. You can keep using the versions you have received even if development ends.
 
 The installer deploys SUPUS and NetBox 4.4.5 without additional plugins on a fresh Ubuntu Server VM. Switch discovery supports the MikroTik RouterOS API and Generic SNMP.
 

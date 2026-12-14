@@ -11,7 +11,7 @@ The roadmap lists priorities. Release dates for future versions have not been se
 - [x] Validate installation of the corrected 0.6.1 package downloaded from GitHub on a fresh VM (owner acceptance, 2026-12-10).
 - [x] Verify access to NetBox and SUPUS and initial live network inventory (owner acceptance, 2026-12-10).
 - [x] Publish [16 bilingual technical guides](docs/README.md) and the [interface gallery](assets/screenshots/README.md) with anonymized IP and MAC addresses.
-- [x] Publish [access information](SUPPORT.md) and the [license for 0.6.1](LICENSE.md).
+- [x] Publish [access information](SUPPORT.md) and the [worldwide SUPUS license](LICENSE.md) with updates included.
 - [ ] Verify reboot persistence and remaining regression scenarios.
 - [ ] Complete the security review and check third-party license compatibility.
 - [ ] Replace the soundtracks in SUPUS Commercial and SUPUS Product Travel.

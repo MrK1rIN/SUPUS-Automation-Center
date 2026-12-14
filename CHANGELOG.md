@@ -4,6 +4,7 @@ This document summarizes release milestones. It does not include internal implem
 
 ## [Clean Installer 0.6.1 · Pre-Beta](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1)
 
+- **2026-12-14** — Clarified the [SUPUS license](LICENSE.md). A single payment covers worldwide use and all future updates and versions for the lifetime of the project. This applies to existing Pre-Beta customers as well. Users can continue using versions already received if development ends.
 - **2026-12-11** — Public release of the corrected installer as an AES-256 encrypted ZIP, with a SHA-256 file, audit and test report. See the [license](LICENSE.md) and [installation instructions](docs/en/installation.md).
 - **2026-12-10** — The project owner confirmed successful download, deployment on a fresh VM, access to NetBox and SUPUS, and an initial live inventory. [Technical Documentation 1.0 RC6](docs/README.md) covers 16 subjects in English and Russian.
 - **2026-12-09** — Fixed the default network configuration without changing the installer version or application payload. All 33 local tests passed. See the [archive checksums](docs/BASELINE.md) to identify this build.

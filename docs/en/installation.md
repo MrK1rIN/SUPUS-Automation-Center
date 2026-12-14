@@ -18,7 +18,9 @@ The owner previously reported successful installation of 0.6 on Ubuntu 22.04. On
 
 ## Preparation and PREVIEW
 
-Before purchasing, read the [SUPUS license](../../LICENSE.md) and [access details in Russian](https://boosty.to/supus/posts/bd048c76-1ced-48ad-b3c0-c17be89bc0ee). The Pre-Beta 0.6.1 license costs **RUB 5,000**. The published agreement applies to this build. The `LICENSE_DRAFT.txt` file inside the archive is an earlier draft.
+Before purchasing, read the [SUPUS license](../../LICENSE.md) and [access details in Russian](https://boosty.to/supus/posts/bd048c76-1ced-48ad-b3c0-c17be89bc0ee). The **one-time fee of RUB 5,000** covers worldwide use and includes all future updates and new versions of SUPUS for the lifetime of the project. If you already paid for Pre-Beta 0.6.1, you do not need to purchase access again.
+
+The published agreement applies to this build. The `LICENSE_DRAFT.txt` file inside the archive is an earlier draft.
 
 The [public release](https://github.com/MrK1rIN/SUPUS-Automation-Center/releases/tag/supus-v0.6.1) contains the encrypted ZIP and checksum file. The password is supplied separately through a [paid Boosty post](https://boosty.to/supus/posts/f367e875-4c07-4cf1-a0ed-69089c6400c6). Do not publish it, share it with third parties or include it in commands, reports or support requests.
 
